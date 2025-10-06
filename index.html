@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GAJAR MOTORS - Dirija o seu futuro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="header">
+    <div class="logo-container">
+      <div class="logo">🐆 GAJAR MOTORS</div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#veiculos">Veículos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <h1>GAJAR MOTORS</h1>
+      <p>Dirija o seu futuro</p>
+      <a href="#veiculos" class="cta-button">Conheça Nossa Frota</a>
+    </div>
+  </section>
+
+  <section class="sobre" id="sobre">
+    <h2>Sobre a GAJAR MOTORS</h2>
+    <div class="sobre-content">
+      <p>A <strong>GAJAR</strong> nasceu da paixão por automóveis e do desejo de oferecer uma experiência de compra diferenciada e empolgante. Mais do que uma simples loja de carros, somos o ponto de partida para a sua próxima aventura sobre rodas.</p>
+      <p>Nosso nome, <strong>GAJAR</strong>, não foi escolhido por acaso. Ele evoca a agilidade, a força e a elegância de um guepardo, animal conhecido por sua velocidade e capacidade de adaptação. Da mesma forma, buscamos esses valores em cada um de nossos veículos, selecionados criteriosamente para garantir performance, segurança e design de ponta.</p>
+      <p>Acreditamos que dirigir é mais do que apenas se locomover; é uma forma de expressar sua personalidade e conquistar novos horizontes. Por isso, nosso slogan, <strong>"Dirija o seu futuro"</strong>, resume a nossa missão: ser a ponte entre você e a realização dos seus sonhos.</p>
+      <p>Venha nos visitar e descubra como a <strong>GAJAR</strong> pode colocar você no banco do motorista do seu próprio futuro.</p>
+    </div>
+  </section>
+
+  <section class="veiculos" id="veiculos">
+    <h2>Por que escolher a GAJAR?</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <h3>✅ Garantia de Qualidade</h3>
+        <p>Todos os veículos são rigorosamente inspecionados por nossa equipe técnica especializada, garantindo total confiabilidade e segurança para você e sua família.</p>
+      </div>
+      <div class="feature-card">
+        <h3>✅ Atendimento Personalizado</h3>
+        <p>Nossa equipe de especialistas está pronta para entender suas necessidades e encontrar o veículo perfeito que combina com seu estilo de vida e expectativas.</p>
+      </div>
+      <div class="feature-card">
+        <h3>✅ Financiamento Descomplicado</h3>
+        <p>Oferecemos as melhores condições e taxas do mercado, com processos simplificados para que você realize seu sonho sem complicações.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contato" id="contato">
+    <h2>Fale Conosco</h2>
+    <div class="contato-container">
+      <form id="contactForm">
+        <div>
+          <label for="nome">Nome:</label>
+          <input type="text" id="nome" name="nome" required>
+        </div>
+        <div>
+          <label for="email">E-mail:</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div>
+          <label for="assunto">Assunto:</label>
+          <input type="text" id="assunto" name="assunto" required>
+        </div>
+        <div>
+          <label for="mensagem">Mensagem:</label>
+          <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+        </div>
+        <button type="submit">Enviar Mensagem</button>
+      </form>
+
+      <div class="info-box">
+        <h3>Informações de Contato</h3>
+        <p>
+          📞 <strong>Telefone:</strong> (51) 99999-9999<br>
+          📧 <strong>E-mail:</strong> contato@gajarmotors.com.br<br>
+          📍 <strong>Endereço:</strong> Rua das Avenidas, 123 - Centro - Caxias do Sul/RS
+        </p>
+        <h3>Horário de Funcionamento</h3>
+        <p>
+          Segunda a Sexta-feira: 08h às 18h<br>
+          Sábado: 08h às 12h
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Siga nas redes sociais: <a href="https://www.instagram.com/gajarmotors" target="_blank">Instagram</a></p>
+    <p>© 2025 GAJAR MOTORS. Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const header = document.getElementById('header');
+      if (window.scrollY > 100) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+    });
+
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Mensagem enviada com sucesso! Entraremos em contato em breve.');
+      e.target.reset();
+    });
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
